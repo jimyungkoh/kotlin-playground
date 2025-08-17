@@ -22,9 +22,9 @@ val language: String = "Kotlin"
 
 // 문자열 템플릿 (String Template) 사용
 val userName = "개발자"
-val age = 25
+val userAge = 25
 
-val introduction = "안녕하세요! 저는 $userName이고, 나이는 ${age}세입니다."
+val introduction = "안녕하세요! 저는 $userName, 나이는 ${userAge}세입니다."
 val calculation = "10 + 20 = ${10 + 20}"
 
 // TODO: 문자열 템플릿을 사용해서 다음 문자열들을 만들어보세요:

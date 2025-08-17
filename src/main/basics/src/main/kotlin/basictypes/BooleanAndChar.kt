@@ -83,7 +83,7 @@ fun main() {
     // TODO: 위에서 선언한 Character 변수들을 출력하세요
     
     println("\n=== 이스케이프 시퀀스 예제 ===")
-    println("줄바꿈 전$newline줄바꿈 후")
+    println("줄바꿈 전${newline}줄바꿈 후")
     println("탭${tab}문자")
     println("백슬래시: $backslash")
     println("따옴표: $singleQuote$doubleQuote")
